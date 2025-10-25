@@ -1,0 +1,22 @@
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+.input-image {
+     width: 190px;
+    height: 120px;
+    border-radius: 0.357rem !important;
+    background-color: #cecbcb;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: 2px dashed #aaa;
+    transition: 0.2s;
+}
